@@ -1,0 +1,12 @@
+backend/node_modules/
+frontend/node_modules/
+
+backend/.env
+frontend/.env
+
+frontend/dist/
+backend/dist/
+
+.vscode/
+
+.DS_Store
